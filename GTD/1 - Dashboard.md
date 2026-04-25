@@ -1,5 +1,5 @@
 ## 🎯 Weekly Focus
-- Festa dei bimbi
+- [x] Festa dei bimbi
 
 ## 🔴 Top Priority Next Actions
 
