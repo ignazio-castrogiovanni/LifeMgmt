@@ -1,0 +1,3 @@
+- Sistemare la vespa
+- Ordinare la pietra per il forno della pizza
+- Pulire la macchina del caffe'

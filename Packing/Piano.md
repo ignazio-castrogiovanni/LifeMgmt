@@ -1,0 +1,6 @@
+- [ ] Quaderno del Pianoforte / Laptop
+- [x] Cuffie
+- [x] Digital Piano 
+- [x] Digital Piano Charger
+- [x] Digital Piano Pedal
+- [x] Digital Piano Computer Cable

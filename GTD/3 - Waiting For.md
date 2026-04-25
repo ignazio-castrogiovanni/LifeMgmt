@@ -1,0 +1,1 @@
+- [x] Aspettare risposta nonni per regali Giulia e Claudio

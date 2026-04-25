@@ -1,0 +1,6 @@
+- [x] Shoes  
+- [x] Socks  
+- [x] Undies  
+- [x] Shorts  
+- [x] Watch + HR + charger  
+- [x] T-shirts

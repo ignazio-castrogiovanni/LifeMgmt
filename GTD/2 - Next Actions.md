@@ -1,0 +1,19 @@
+- [x] Create the dough - #brioscine
+- [x] Capire quando e' la festa dei bimbi #festa_bimbi - Sabato 7 Marzo 14:30
+- [x] Capire cosa regalare noi a Claudio #compleanno_Claudio - Costume, pentole, macchinaCaffe', libro (?)
+- [x] Capire cosa regalare noi a Giulia #compleanno_Giulia - costumi, jewelry box, jewelry, Barbie, Libro (?)
+- [x] Capire quali sono i giochi e gli invitati per la festa dei bimbi - Pinata, facepaint, colouring slapbands, keyring con beads, sandpit
+- [x] Chiedere ai nonni cosa pensano dei regali dei bimbi
+- [x] Capire cosa regalano i nonni a Claudio
+- [x] Capire cosa regalano i nonni a Giulia
+- [ ] Preparare Pizzette
+- [ ] Pianificare Stromboli - Brainstorm date possibili
+- [ ] Identify details to claim warranty
+- [x] Trovare special activity solo time con Giulia (bici la Domenica quando Claudio dorme)
+- [ ] Trovare special activity solo time con Claudio (calcio/tennis/basket il finesettimana)
+- [ ] Capire cosa regalano Gigi e Gaga a Giulia
+- [ ] Capire cosa regalano Gigi e Gaga a Giulia
+- [ ] Comprare magliette (grigie e nere)
+- [ ] Comprare scarpe da corsa
+- [ ] Pay ATO
+- [ ] Pay Credit Card on the 15

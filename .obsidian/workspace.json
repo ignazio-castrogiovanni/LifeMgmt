@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "d1bd747e5e294693",
+    "type": "split",
+    "children": [
+      {
+        "id": "993e4604a7cb3a2a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f8ad47d05bdae83",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          }
+        ]
+      },
+      {
+        "id": "4a6102a0abe59b4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c08e61d560c32e4",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d54f3f212c83569a",
+    "type": "split",
+    "children": [
+      {
+        "id": "93cf34d19fc2e65d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "95201c9bec105d35",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "18081d4282f3cbc6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3dcd3ec32fb22c24",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a5461f35cb1af473",
+    "type": "split",
+    "children": [
+      {
+        "id": "caa313e10ed95322",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eff13d71d7cd6d56",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "852709ac4f1d27cc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "e39ff76689053bb0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "037eba15b8e82e20",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b02bdeb832a9e614",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "4f8ad47d05bdae83",
+  "lastOpenFiles": [
+    "Packing/Winter in Italy - 3 Months - Return.md",
+    "Packing/Work.md",
+    "Packing/Winter in Italy - Christmas 2025.md",
+    "Packing/Winter in Italy - 3 Months.md",
+    "Packing/Winter in Carini - 1 Night.md",
+    "Packing/Winter in Italy - 1 Week.md",
+    "Packing/Winter in Italy - 1 Month - Christmas 2024.md",
+    "Packing/Winter in Italy - 1 Month.md",
+    "Packing/Winter in Italy - 1 Month - Christmas 2024 Return.md",
+    "Packing/Summer in NSW - 3 days.md",
+    "Packing/Summer in Sicily - 1 Month.md",
+    "Packing/Spring in Sicily - 1 Month + Wedding in Scotland.md",
+    "Packing/Winter in Araluen.md",
+    "Packing/Summertime in Berry - 1 night, 1 day.md",
+    "Packing/Summer in Sicily - 3 days.md",
+    "Packing/Spring in Scotland - 4 days.md",
+    "Packing/Summer in Newcastle - 2 days.md",
+    "Packing/Late Autumn in Nicolosi Etna - 3 days.md",
+    "Packing/Summer in Byron Bay - 6 days.md",
+    "Packing/Spring in Tasmania - 5 days.md",
+    "Packing/Autumn in Noto - 1 Night.md",
+    "Packing/Autumn in Scotland - 2 weeks.md",
+    "Packing/Running.md",
+    "Packing/Piano.md",
+    "Packing/Blue Mountains 2 nights 2 days.md",
+    "Packing/Getaway down South - Summer but Cold - 3 nights 2 days.md",
+    "Packing",
+    "GTD/02 - Archived",
+    "GTD/01 - Projects",
+    "GTD/00 - Inbox",
+    "GTD"
+  ]
+}
